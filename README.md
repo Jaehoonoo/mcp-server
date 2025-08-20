@@ -1,1 +1,1 @@
-Initial Commit
+This project connects to Claude as the MCP host with the MCP server I made which functions to get forecast and severe weather alerts, which will then be used by the Claude LLM based on the user prompt.
